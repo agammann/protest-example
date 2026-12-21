@@ -8,7 +8,7 @@ This is the generated demonstration site for [Protest](https://github.com/agamma
 
 ## Launch the editor locally
 
-This site previews a generated event page. To make a flier on Windows, get `Protest-1.0.2-windows-x64.zip` and `SHA256SUMS` from the [editor release](https://github.com/agammann/protest/releases/tag/v1.0.2). [Verify and extract the ZIP](https://github.com/agammann/protest#start-on-windows), then run **Start Protest.cmd**. Open the local address printed in the terminal, normally `http://127.0.0.1:4317/`. Other platforms can [build from source](https://github.com/agammann/protest#build-from-source).
+This site previews a generated event page. To make a flier on Windows, get `Protest-1.0.4-windows-x64.zip` and `SHA256SUMS` from the [editor release](https://github.com/agammann/protest/releases/tag/v1.0.4). [Verify and extract the ZIP](https://github.com/agammann/protest#start-on-windows), then run **Start Protest.cmd**. Open the local address printed in the terminal, normally `http://127.0.0.1:4317/`. Other platforms can [build from source](https://github.com/agammann/protest#build-from-source).
 
 ## Explore the output
 
